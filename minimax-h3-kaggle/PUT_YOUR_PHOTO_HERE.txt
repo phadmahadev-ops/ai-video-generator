@@ -1,0 +1,10 @@
+👉 Is file ko delete karo aur apni reference photo yahin upload karo.
+
+File name bilkul ye hona chahiye:  reference.png
+
+- Clear, front-facing, achhi lighting me photo.
+- Jis character ka video chahiye wahi photo.
+- Background bhi isi photo se aayega, to wahi background rakho jo video me chahiye.
+
+Agar photo Kaggle me upload karni hai to /kaggle/working/reference.png rakho
+aur config.py me REF_IMAGE_URL = "" kar do.

@@ -11,6 +11,10 @@ prompt briefs.
 [![Local Setup](https://img.shields.io/badge/Local-GPU_guide-teal)](docs/LOCAL_SETUP.md)
 [![Quality Tips](https://img.shields.io/badge/Quality-Tips-gold)](docs/QUALITY_TIPS.md)
 
+> 🔥 **NEW — MiniMax H3 one-click on Kaggle:** full GGUF workflow, automatic
+> video + audio generation with identity/face consistency, single cell.
+> 👉 [minimax-h3-kaggle/README.md](minimax-h3-kaggle/README.md)
+
 ## ✨ Features
 
 - 📚 **3 ready-to-run notebooks** — MiniMax H3 · LTX-Video · prompt enhancer
