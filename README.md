@@ -14,6 +14,10 @@ prompt briefs.
 > 🔥 **NEW — MiniMax H3 one-click on Kaggle:** full GGUF workflow, automatic
 > video + audio generation with identity/face consistency, single cell.
 > 👉 [minimax-h3-kaggle/README.md](minimax-h3-kaggle/README.md)
+>
+> ⚡ **Best + UI + fast:** [`notebooks/minimax_h3_kaggle_BEST.ipynb`](notebooks/minimax_h3_kaggle_BEST.ipynb)
+> — Turbo INT8 v2 with `H3_VARIANT = "official"` (Ref2VA, 8 steps), Gradio UI,
+> 1-3 reference photos + voice clone, trim-start cleanup. Use `"fused"` for 4-step speed.
 
 ## ✨ Features
 
